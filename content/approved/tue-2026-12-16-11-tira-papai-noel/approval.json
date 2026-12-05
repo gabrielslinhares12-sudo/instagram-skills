@@ -1,0 +1,29 @@
+{
+  "id": "tue-2026-12-16-11-tira-papai-noel",
+  "kind": "carousel",
+  "preset_id": "TUE-TIRINHAS",
+  "approved": true,
+  "visual_reviewed": true,
+  "owner_authorized": true,
+  "original_mascot_pixel_match_verified": false,
+  "release_commit": "8efc3157ee78ac45f549860db7d0cbbb954ff086",
+  "media_folder": "content/media/instagram/2026-12-16/tira-papai-noel-11h",
+  "media_sha256": [
+    "74fb86c69d8e2ef97f1a82f2b7817aa59cdfa45b201eeb504c9a48125107e428",
+    "149c51048bc36476aa7e7412dd8419af8673a014678990db8171e8d79839de8a",
+    "c75d6ad1343b8db25d4d1fc1203ad5077f2dcd28072b8c884b96087c615506ca",
+    "b250f5d2d1b87216361d14301c337582aeb879a374269cb4ba0344e330fa1cb6",
+    "7f99aec1528187d9e1dfe2044b04a14c1e4b0a0f97724a40144fbdb32aced5e1"
+  ],
+  "media_urls": [
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/8efc3157ee78ac45f549860db7d0cbbb954ff086/content/media/instagram/2026-12-16/tira-papai-noel-11h/01.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/8efc3157ee78ac45f549860db7d0cbbb954ff086/content/media/instagram/2026-12-16/tira-papai-noel-11h/02.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/8efc3157ee78ac45f549860db7d0cbbb954ff086/content/media/instagram/2026-12-16/tira-papai-noel-11h/03.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/8efc3157ee78ac45f549860db7d0cbbb954ff086/content/media/instagram/2026-12-16/tira-papai-noel-11h/04.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/8efc3157ee78ac45f549860db7d0cbbb954ff086/content/media/instagram/2026-12-16/tira-papai-noel-11h/05.jpg"
+  ],
+  "caption": "Quem inventou o Papai Noel vestido de vermelho? 🎅\n\nNão foi refrigerante nenhum: ele já aparecia de vermelho décadas antes dos anúncios famosos.\n\nMas tenta explicar isso pra Dona Cida. 📞\n\nMarca a pessoa que espalha fofoca mais rápido que o Wi-Fi.\n\n#Tirinha #PapaiNoel #Natal #TemUmaExplicação #Lúmino",
+  "distribution_mode": "api_carousel_without_native_music",
+  "owner_authorized_without_music": true,
+  "approval_note": "Proprietário aprovou em 05/12/2026 na conversa: \"pode botar por cano e fazer até o final\" (conteúdo de 13 a 31/12, 11h). Tirinhas no modelo aprovado (\"Perfeito siga com esse modelo\"). Sem música."
+}
