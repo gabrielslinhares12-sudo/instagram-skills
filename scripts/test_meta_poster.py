@@ -201,7 +201,7 @@ class MetaPosterTests(unittest.TestCase):
         self.assertEqual(result["media_id"], "500")
         calls = self.session.request.call_args_list
         self.assertEqual(calls[1].kwargs["data"], {
-            "media_type": "REELS", "video_url": video, "share_to_feed": "true",
+            "media_type": "REELS", "video_url": video, "share_to_feed": "false",
             "caption": "Legenda aprovada.", "cover_url": IMAGE_URL, "is_ai_generated": "true",
         })
         self.assertEqual([call.args[0] for call in calls], ["GET", "POST", "GET", "GET", "POST"])

@@ -350,7 +350,7 @@ class MetaPoster:
                     options["trial_params"] = json.dumps(
                         {"graduation_strategy": "MANUAL"}, separators=(",", ":"))
                 self._create_container({"media_type": "REELS", "video_url": media_urls[0],
-                                        "share_to_feed": "false" if trial else "true",
+                                        "share_to_feed": "false",  # Reels só na aba Reels, fora da grade de posts (decisão do proprietário 05/12/2026)
                                         **options}, reel=True)
             else:
                 self._create_container({"image_url": media_urls[0], **options})
