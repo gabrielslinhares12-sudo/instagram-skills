@@ -1,3 +1,6 @@
+> # ⚠️ PADRÃO VISUAL ATIVO DESDE 05/12/2026: [TUE-MESTRE-02](TUE-MESTRE-02/TUE-MESTRE-02.md)
+> Capa/post único/thumb: [REFERENCIA-CAPA-TUE-MESTRE-02.jpg](TUE-MESTRE-02/REFERENCIA-CAPA-TUE-MESTRE-02.jpg). Internas: cenas livres do tema, texto no lado aberto, destaque em etiqueta amarela arredondada. Prevalece sobre a direção visual abaixo (papel claro, pincelada amarela, faixa branca). Regras editoriais e de publicação seguem valendo.
+
 # TUE-MESTRE-01 — PADRÃO ORIGINAL LÚMINO
 
 ## REGRA PRIORITÁRIA — REELS 9:16 SEM BORDAS (04/11/2026)
