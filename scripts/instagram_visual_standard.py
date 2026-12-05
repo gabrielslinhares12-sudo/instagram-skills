@@ -738,8 +738,11 @@ def audit_queue(root: Path=ROOT, *, only_ids: set[str] | None = None) -> dict:
             # commit fixado, à legenda e à rota Meta sem música. Não declara
             # correspondência pixel a pixel do Lúmino.
             record2=root/"content/approved"/slug/"approval.json"
-            if record2.is_file() and read_json(record2).get("preset_id")=="TUE-MESTRE-02":
+            if record2.is_file() and read_json(record2).get("preset_id") in ("TUE-MESTRE-02","TUE-TIRINHAS"):
                 approval=read_json(record2)
+                # TUE-TIRINHAS: tirinhas quadradas 1080x1080 (aprovadas pelo
+                # proprietário em 05/12/2026); mesmo recibo do TUE-MESTRE-02.
+                size2=(1080,1080) if approval.get("preset_id")=="TUE-TIRINHAS" else (1080,1350)
                 pinned=approval.get("release_commit")
                 folder=approval.get("media_folder")
                 hashes=post.get("media_sha256") or []
@@ -776,8 +779,8 @@ def audit_queue(root: Path=ROOT, *, only_ids: set[str] | None = None) -> dict:
                     if not image_file.is_file() or sha256(image_file)!=digest:
                         raise VisualError(f"Arte TUE-MESTRE-02 ausente ou modificada: {slug}")
                     with Image.open(image_file) as im:
-                        if im.format!="JPEG" or im.size!=(1080,1350):
-                            raise VisualError(f"Arte TUE-MESTRE-02 deve ser JPEG 1080x1350: {slug}")
+                        if im.format!="JPEG" or im.size!=size2:
+                            raise VisualError(f"Arte {approval.get('preset_id')} deve ser JPEG {size2[0]}x{size2[1]}: {slug}")
                 verify_publication_route(approval)
                 reviewed.append(slug)
                 continue
