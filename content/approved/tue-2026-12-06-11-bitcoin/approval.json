@@ -1,0 +1,29 @@
+{
+  "id": "tue-2026-12-06-11-bitcoin",
+  "kind": "carousel",
+  "preset_id": "TUE-MESTRE-02",
+  "approved": true,
+  "visual_reviewed": true,
+  "owner_authorized": true,
+  "original_mascot_pixel_match_verified": false,
+  "release_commit": "a679912c290b935dce5c819c06e6371755315a6a",
+  "media_folder": "content/media/instagram/2026-12-06/bitcoin-11h",
+  "media_sha256": [
+    "774730b2c3b0437770ae576d3de02f88367c4b8972cd445bb0022f9f390b9b8c",
+    "8b81a9fb361a3b128414d3f193d2675740ef2943ba04d8a2a19136df1bf58867",
+    "a71029029c063235824c8b52c3354f343e058503e64e92aee7d1af72cf615117",
+    "43da133aa64ccfeb7f34cc0fd0b19d13ce92d2be51b0fdee464167e1e907cc57",
+    "4b877a1f3364a623973edd31852419b83030797c8f17f0f600c87dfe8ce416a9"
+  ],
+  "media_urls": [
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-06/bitcoin-11h/01.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-06/bitcoin-11h/02.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-06/bitcoin-11h/03.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-06/bitcoin-11h/04.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-06/bitcoin-11h/05.jpg"
+  ],
+  "caption": "O Bitcoin perdeu mais da metade do valor, e não foi por acaso. 📉\n\nSaiu de US$ 126 mil em outubro de 2025 para cerca de US$ 61 mil. Só novembro teve a pior queda mensal desde 2022.\n\nApostas com dinheiro emprestado, vendas automáticas e investidores grandes saindo: arrasta pro lado e entende o efeito dominó. (Não é recomendação de investimento.)\n\nManda pra aquele amigo que só fala de cripto.\n\n#Bitcoin #Criptomoedas #Economia #TemUmaExplicação #Curiosidades",
+  "distribution_mode": "api_carousel_without_native_music",
+  "owner_authorized_without_music": true,
+  "approval_note": "Proprietário aprovou em 05/12/2026 04:35 BRT na conversa: \"Pode fazer o post dos 7... agendamento dos 7 direto pela plataforma da Meta\". Semana 06-12/12, 11h, padrão TUE-MESTRE-02, sem música."
+}

@@ -733,6 +733,54 @@ def audit_queue(root: Path=ROOT, *, only_ids: set[str] | None = None) -> dict:
                 verify_publication_route(approval)
                 reviewed.append(slug)
                 continue
+            # TUE-MESTRE-02 (padrão aprovado pelo proprietário em 05/12/2026):
+            # liberação por recibo próprio, vinculado aos SHA256 exatos, ao
+            # commit fixado, à legenda e à rota Meta sem música. Não declara
+            # correspondência pixel a pixel do Lúmino.
+            record2=root/"content/approved"/slug/"approval.json"
+            if record2.is_file() and read_json(record2).get("preset_id")=="TUE-MESTRE-02":
+                approval=read_json(record2)
+                pinned=approval.get("release_commit")
+                folder=approval.get("media_folder")
+                hashes=post.get("media_sha256") or []
+                if (not isinstance(pinned,str) or not re.fullmatch(r"[0-9a-f]{40}",pinned)
+                        or not isinstance(folder,str)
+                        or not folder.startswith("content/media/instagram/")
+                        or ".." in folder
+                        or approval.get("id")!=slug
+                        or approval.get("kind")!="carousel"
+                        or approval.get("approved") is not True
+                        or approval.get("visual_reviewed") is not True
+                        or approval.get("owner_authorized") is not True
+                        or approval.get("original_mascot_pixel_match_verified") is not False
+                        or not isinstance(approval.get("approval_note"),str)
+                        or len(approval["approval_note"].strip())<30
+                        or not 2<=len(hashes)<=spec_max_pages(root)
+                        or approval.get("media_sha256")!=hashes
+                        or approval.get("media_urls")!=post.get("media_urls")
+                        or post.get("caption")!=approval.get("caption")
+                        or approval.get("distribution_mode")!="api_carousel_without_native_music"
+                        or approval.get("owner_authorized_without_music") is not True
+                        or post.get("distribution_mode")!="api_carousel_without_native_music"
+                        or post.get("owner_authorized_without_music") is not True
+                        or post.get("ai_origin")!="synthetic"
+                        or post.get("content_style")!="clearly_illustrated"):
+                    raise VisualError(f"TUE-MESTRE-02 não corresponde ao recibo do proprietário: {slug}")
+                prefix=("https://raw.githubusercontent.com/gabrielslinhares12-sudo/"
+                        "instagram-skills/"+pinned+"/"+folder.rstrip("/")+"/")
+                names=[f"{i:02d}.jpg" for i in range(1,len(hashes)+1)]
+                if post.get("media_urls")!=[prefix+n for n in names]:
+                    raise VisualError(f"URLs TUE-MESTRE-02 fora do commit fixado: {slug}")
+                for name,digest in zip(names,hashes):
+                    image_file=root/folder/name
+                    if not image_file.is_file() or sha256(image_file)!=digest:
+                        raise VisualError(f"Arte TUE-MESTRE-02 ausente ou modificada: {slug}")
+                    with Image.open(image_file) as im:
+                        if im.format!="JPEG" or im.size!=(1080,1350):
+                            raise VisualError(f"Arte TUE-MESTRE-02 deve ser JPEG 1080x1350: {slug}")
+                verify_publication_route(approval)
+                reviewed.append(slug)
+                continue
             manifest=root/"content/approved"/slug/"visual-manifest.json"
             if not manifest.is_file():
                 raise VisualError(f"Carrossel aprovado sem verificacao de estilo: {slug}")

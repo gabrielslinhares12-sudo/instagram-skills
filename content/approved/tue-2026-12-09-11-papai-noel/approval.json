@@ -1,0 +1,27 @@
+{
+  "id": "tue-2026-12-09-11-papai-noel",
+  "kind": "carousel",
+  "preset_id": "TUE-MESTRE-02",
+  "approved": true,
+  "visual_reviewed": true,
+  "owner_authorized": true,
+  "original_mascot_pixel_match_verified": false,
+  "release_commit": "a679912c290b935dce5c819c06e6371755315a6a",
+  "media_folder": "content/media/instagram/2026-12-09/papai-noel-11h",
+  "media_sha256": [
+    "30b5a294199ae25a86b4784c0574cef93dd680d71cd7ea8bf53e5c48e2bcbd91",
+    "2a43b68c930d906363bf82f81547e866e63a345e0785f18e2a770518e7399f9a",
+    "36ce12f6748fb7e18c2f022cc5eb4071d2e777ff60068c1fb367ff2fd6af54ac",
+    "3d32e20629320c047440509e0681184a295f96e7c0adbf3004be6f78d9a53eaf"
+  ],
+  "media_urls": [
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-09/papai-noel-11h/01.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-09/papai-noel-11h/02.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-09/papai-noel-11h/03.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-09/papai-noel-11h/04.jpg"
+  ],
+  "caption": "Não, a Coca-Cola não inventou o Papai Noel de vermelho. 🎅\n\nO vermelho já aparecia décadas antes, desde as roupas de São Nicolau até os desenhos do século 19. A Coca ajudou a espalhar a imagem a partir de 1931.\n\nArrasta e descobre a origem de verdade.\n\nManda pra quem sempre conta essa história na ceia.\n\n#PapaiNoel #Natal #Historia #TemUmaExplicação #Curiosidades",
+  "distribution_mode": "api_carousel_without_native_music",
+  "owner_authorized_without_music": true,
+  "approval_note": "Proprietário aprovou em 05/12/2026 04:35 BRT na conversa: \"Pode fazer o post dos 7... agendamento dos 7 direto pela plataforma da Meta\". Semana 06-12/12, 11h, padrão TUE-MESTRE-02, sem música."
+}

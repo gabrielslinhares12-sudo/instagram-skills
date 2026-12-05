@@ -1,0 +1,27 @@
+{
+  "id": "tue-2026-12-10-11-cebola",
+  "kind": "carousel",
+  "preset_id": "TUE-MESTRE-02",
+  "approved": true,
+  "visual_reviewed": true,
+  "owner_authorized": true,
+  "original_mascot_pixel_match_verified": false,
+  "release_commit": "a679912c290b935dce5c819c06e6371755315a6a",
+  "media_folder": "content/media/instagram/2026-12-10/cebola-11h",
+  "media_sha256": [
+    "650b5776cbb635a9584210d5a6121a06bfb4b13ae4c585a4e76a7a8c57443be2",
+    "edcd6db255d73f400454434b4af754b3ee605fdf5401418079d861bc2462e3f0",
+    "eb350fed7baee01677f13cbfc1c1d1ae613b438d548f6960a6d94eef589f4ae9",
+    "f2d1b8e3530f1da54cb25ba8aa86fab1fcb2e34ca37861b891da59bcab35acda"
+  ],
+  "media_urls": [
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-10/cebola-11h/01.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-10/cebola-11h/02.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-10/cebola-11h/03.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-10/cebola-11h/04.jpg"
+  ],
+  "caption": "Por que a cebola faz a gente chorar? 🧅😢\n\nNão é tristeza, é química. Ao cortar, a cebola solta um gás que irrita os olhos, e eles choram para se limpar.\n\nNo fim, tem o truque pra cortar sem lágrimas.\n\nManda pra quem sempre foge da cebola na cozinha.\n\n#Cebola #Ciencia #Cozinha #TemUmaExplicação #Curiosidades",
+  "distribution_mode": "api_carousel_without_native_music",
+  "owner_authorized_without_music": true,
+  "approval_note": "Proprietário aprovou em 05/12/2026 04:35 BRT na conversa: \"Pode fazer o post dos 7... agendamento dos 7 direto pela plataforma da Meta\". Semana 06-12/12, 11h, padrão TUE-MESTRE-02, sem música."
+}

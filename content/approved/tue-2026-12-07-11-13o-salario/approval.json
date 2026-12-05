@@ -1,0 +1,27 @@
+{
+  "id": "tue-2026-12-07-11-13o-salario",
+  "kind": "carousel",
+  "preset_id": "TUE-MESTRE-02",
+  "approved": true,
+  "visual_reviewed": true,
+  "owner_authorized": true,
+  "original_mascot_pixel_match_verified": false,
+  "release_commit": "a679912c290b935dce5c819c06e6371755315a6a",
+  "media_folder": "content/media/instagram/2026-12-07/13o-salario-11h",
+  "media_sha256": [
+    "37df0d2c71db177d1eae391c7ef5ea495c9f92ee894c32b7c1f997d9a6e1e6e3",
+    "eab8966777902af7cc7e3dab7c711755d8c9b3b56a870ae30174a6d39314ecc6",
+    "a90b15a60bf309b22099dd7fad6294ad2f2a53319d43716d414a85aaa4f9dd25",
+    "eaf6de666451fd3aba7d8fd6a66ef5d672b4395c22fecd66ce68a0532c7b7e2b"
+  ],
+  "media_urls": [
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-07/13o-salario-11h/01.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-07/13o-salario-11h/02.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-07/13o-salario-11h/03.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-07/13o-salario-11h/04.jpg"
+  ],
+  "caption": "Você sabe por que existe o 13º salário? 💰\n\nEle virou lei em 13 de julho de 1962. Antes disso, a \"gratificação de Natal\" era só um agrado de algumas empresas.\n\nArrasta e descobre quem criou, como é calculado e por que ele chega em duas parcelas.\n\nManda pra quem já está contando os dias pra segunda parcela.\n\n#13Salario #Economia #HistoriaDoBrasil #TemUmaExplicação #Curiosidades",
+  "distribution_mode": "api_carousel_without_native_music",
+  "owner_authorized_without_music": true,
+  "approval_note": "Proprietário aprovou em 05/12/2026 04:35 BRT na conversa: \"Pode fazer o post dos 7... agendamento dos 7 direto pela plataforma da Meta\". Semana 06-12/12, 11h, padrão TUE-MESTRE-02, sem música."
+}

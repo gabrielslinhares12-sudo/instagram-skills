@@ -1,0 +1,27 @@
+{
+  "id": "tue-2026-12-11-11-tregua-1914",
+  "kind": "carousel",
+  "preset_id": "TUE-MESTRE-02",
+  "approved": true,
+  "visual_reviewed": true,
+  "owner_authorized": true,
+  "original_mascot_pixel_match_verified": false,
+  "release_commit": "a679912c290b935dce5c819c06e6371755315a6a",
+  "media_folder": "content/media/instagram/2026-12-11/tregua-1914-11h",
+  "media_sha256": [
+    "c7cc47b33a64c670419545eb0fbf366afc3a84d1196d489190576ab9281aa70d",
+    "bd854f063f3f7e9196686b2bfd50755198703cab7dd58d3a23f83f8926a723ef",
+    "2d3ece33696e54ca5fc16f480c1d5602e5bd70a59efb9fdc1524a862525d31a9",
+    "433d3bec9b664a2aac819d88914fa8e0f05c1f920bac97db83d71caa8a860a22"
+  ],
+  "media_urls": [
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-11/tregua-1914-11h/01.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-11/tregua-1914-11h/02.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-11/tregua-1914-11h/03.jpg",
+    "https://raw.githubusercontent.com/gabrielslinhares12-sudo/instagram-skills/a679912c290b935dce5c819c06e6371755315a6a/content/media/instagram/2026-12-11/tregua-1914-11h/04.jpg"
+  ],
+  "caption": "No Natal de 1914, a guerra parou. 🕯️\n\nNa Primeira Guerra, soldados inimigos saíram das trincheiras, cantaram, trocaram presentes e, segundo relatos, até jogaram futebol.\n\nArrasta e conhece um dos episódios mais improváveis da história.\n\nSalva e manda pra quem gosta de história.\n\n#Historia #PrimeiraGuerra #Natal #TemUmaExplicação #Curiosidades",
+  "distribution_mode": "api_carousel_without_native_music",
+  "owner_authorized_without_music": true,
+  "approval_note": "Proprietário aprovou em 05/12/2026 04:35 BRT na conversa: \"Pode fazer o post dos 7... agendamento dos 7 direto pela plataforma da Meta\". Semana 06-12/12, 11h, padrão TUE-MESTRE-02, sem música."
+}
