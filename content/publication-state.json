@@ -263,6 +263,12 @@
       "instagram_user_id": "17841433004716815",
       "page_id": "1385407341325017",
       "published_at": "2026-11-10T18:54:19Z"
+    },
+    "tue-2026-12-06-11-bitcoin": {
+      "status": "claimed",
+      "fingerprint": "00b71139abefbf5b59cf7c6b429e35c777ce6ba414f984fb4388a44b573e84e1",
+      "due_at": "2026-12-06T14:00:00Z",
+      "claimed_at": "2026-12-06T14:58:45Z"
     }
   }
 }
