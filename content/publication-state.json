@@ -276,10 +276,15 @@
       "published_at": "2026-12-06T14:59:25Z"
     },
     "tue-2026-12-07-11-13o-salario": {
-      "status": "claimed",
+      "status": "published",
       "fingerprint": "154280a58c3fd8f766d771c995dedcc3c6d226873db077e48f35a9feb77248d7",
       "due_at": "2026-12-07T17:00:00Z",
-      "claimed_at": "2026-12-07T17:01:32Z"
+      "claimed_at": "2026-12-07T17:01:32Z",
+      "media_id": "17980691355165884",
+      "creation_id": "18112394048100158",
+      "instagram_user_id": "17841433004716815",
+      "page_id": "1385407341325017",
+      "published_at": "2026-12-07T17:02:06Z"
     }
   }
 }
