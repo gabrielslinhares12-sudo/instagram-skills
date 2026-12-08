@@ -287,10 +287,15 @@
       "published_at": "2026-12-07T17:02:06Z"
     },
     "tue-2026-12-08-11-arvores-estrelas": {
-      "status": "claimed",
+      "status": "published",
       "fingerprint": "5ea55b7557e4be0dcf622dbb7e9fb86ddc98a09c7c1f9baa1e2209ac50652216",
       "due_at": "2026-12-08T14:00:00Z",
-      "claimed_at": "2026-12-08T14:35:02Z"
+      "claimed_at": "2026-12-08T14:35:02Z",
+      "media_id": "18116641796236004",
+      "creation_id": "18112574456100158",
+      "instagram_user_id": "17841433004716815",
+      "page_id": "1385407341325017",
+      "published_at": "2026-12-08T14:35:35Z"
     }
   }
 }
