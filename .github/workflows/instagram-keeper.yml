@@ -1,0 +1,80 @@
+name: Guardião do horário do Instagram
+# O cron do GitHub atrasa horas ou pula execuções. Este fluxo fica vivo em
+# cadeia: dorme até o próximo horário da fila, dispara a publicação e se
+# redispara. O cron abaixo só reacende a cadeia se ela cair.
+on:
+  workflow_dispatch:
+    inputs:
+      teste:
+        description: 'Minutos para disparos de teste sem publicar, ex. 10,15,20'
+        required: false
+        default: ''
+        type: string
+  schedule:
+    - cron: '7 */2 * * *'
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: instagram-keeper
+  cancel-in-progress: false
+
+jobs:
+  keep:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Teste (sem publicar)
+        if: inputs.teste != ''
+        env:
+          TESTE: ${{ inputs.teste }}
+        run: |
+          prev=0
+          for m in $(echo "$TESTE" | tr ',' ' '); do sleep $(( (m-prev)*60 )); prev=$m
+            echo "teste +${m}min $(date -u +%H:%M:%S)"
+            gh api -X POST repos/$REPO/actions/workflows/instagram-scheduler.yml/dispatches -f ref=main -F 'inputs[dry_run]=true'
+          done
+      - name: Dormir até o próximo horário
+        id: wait
+        if: inputs.teste == ''
+        run: |
+          python3 - <<'PY'
+          import json, os, time, datetime as dt
+          now = dt.datetime.now(dt.timezone.utc)
+          posts = json.load(open('content/schedule.json'))['posts']
+          nxt = None
+          for p in posts:
+              due = dt.datetime.fromisoformat(p['due_at'].replace('Z', '+00:00'))
+              if not os.path.exists(f"approved/{p['id']}/approval.json"):
+                  continue
+              if due > now - dt.timedelta(minutes=2) and (nxt is None or due < nxt[0]):
+                  nxt = (due, p['id'])
+          limit = now + dt.timedelta(minutes=330)
+          fire = False
+          if nxt and nxt[0] + dt.timedelta(seconds=90) <= limit:
+              target = nxt[0] + dt.timedelta(seconds=90); fire = True
+          else:
+              target = limit
+          print('proximo:', nxt[1] if nxt else None, '| acorda:', target.isoformat(), '| publica:', fire, flush=True)
+          time.sleep(max(0, (target - now).total_seconds()))
+          open(os.environ['GITHUB_OUTPUT'], 'a').write(f"fire={'true' if fire else 'false'}\n")
+          PY
+      - name: Disparar publicação
+        if: inputs.teste == '' && steps.wait.outputs.fire == 'true'
+        run: |
+          gh api -X POST repos/$REPO/actions/workflows/instagram-scheduler.yml/dispatches -f ref=main -F 'inputs[dry_run]=false'
+          sleep 600
+          gh api -X POST repos/$REPO/actions/workflows/instagram-scheduler.yml/dispatches -f ref=main -F 'inputs[dry_run]=false'
+      - name: Manter a cadeia viva
+        if: always()
+        run: gh api -X POST repos/$REPO/actions/workflows/instagram-keeper.yml/dispatches -f ref=main
